@@ -11,6 +11,11 @@ import shutil
 from content import SITE, POSTS, PAGES
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+OUT = ROOT
+# Preview mode (`python3 build.py --relative DIR`): relative links ending in
+# index.html, so the site works from any folder or static host without a server.
+RELATIVE = False
+CURRENT = ""  # path of the page being written, relative to the site root
 
 LANGS = {
     "en": {"prefix": "", "html_lang": "en", "nav": ["Home", "Research", "Join Us"],
@@ -23,8 +28,27 @@ LANGS = {
 
 
 def url(lang, path=""):
-    """Site-absolute URL for a page in a language."""
-    return "/" + LANGS[lang]["prefix"] + path
+    """URL for a page in a language (site-absolute, or relative in preview mode)."""
+    target = LANGS[lang]["prefix"] + path
+    if not RELATIVE:
+        return "/" + target
+    return asset(target + "index.html")
+
+
+def asset(target):
+    """Link to a root-relative file from the page being written."""
+    if not RELATIVE:
+        return "/" + target
+    depth = CURRENT.count("/")
+    return "../" * depth + target
+
+
+def search_meta():
+    if not RELATIVE:
+        return ""
+    return ('<meta name="claude:search" content="Preview of the Circuit Intelligence (cirint.com) website: '
+            'a minimal bilingual English and Chinese company site about an AI software factory for embedded devices. '
+            'Visitors read the mission, a ten-station pipeline diagram, research notes and a join-us page.">\n')
 
 
 def logo_svg():
@@ -47,8 +71,8 @@ def layout(lang, title, body, active, path, description):
         for i, (n, p) in enumerate(zip(L["nav"], nav_paths))
     )
     full_title = SITE[lang]["name"] if not title else f"{title} · {SITE[lang]['short']}"
-    canonical = SITE["domain"] + url(lang, path)
-    alt = SITE["domain"] + url(other, path)
+    canonical = SITE["domain"] + "/" + LANGS[lang]["prefix"] + path
+    alt = SITE["domain"] + "/" + LANGS[other]["prefix"] + path
     return f"""<!DOCTYPE html>
 <html lang="{L['html_lang']}">
 <head>
@@ -63,8 +87,8 @@ def layout(lang, title, body, active, path, description):
 <meta property="og:description" content="{html.escape(description)}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:type" content="website">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css">
+{search_meta()}<link rel="icon" href="{asset('favicon.svg')}" type="image/svg+xml">
+<link rel="stylesheet" href="{asset('assets/style.css')}">
 </head>
 <body>
 <header class="top">
@@ -99,15 +123,22 @@ def post_list(lang, posts):
 
 
 def write(rel, text):
-    path = os.path.join(ROOT, rel)
+    path = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
 
 
+def at(page):
+    """Set the page being written, so relative links resolve from it."""
+    global CURRENT
+    CURRENT = page
+
+
 def build():
     for lang, L in LANGS.items():
         pre = L["prefix"]
+        at(pre + "index.html")
         home = PAGES["home"][lang]
         body = f"""<section class="hero">
   <h1>{home['headline']}</h1>
@@ -125,6 +156,7 @@ def build():
 </section>"""
         write(pre + "index.html", layout(lang, "", body, 0, "", home["description"]))
 
+        at(pre + "research/index.html")
         r = PAGES["research"][lang]
         body = f"""<section class="page-head"><h1>{r['title']}</h1><p class="lead">{r['lead']}</p></section>
 {post_list(lang, POSTS)}"""
@@ -132,6 +164,7 @@ def build():
 
         for p in POSTS:
             c = p[lang]
+            at(pre + f"research/{p['slug']}/index.html")
             body = f"""<article class="article">
   <a class="back" href="{url(lang, 'research/')}">{L['back']}</a>
   <h1>{c['title']}</h1>
@@ -142,6 +175,7 @@ def build():
             write(pre + f"research/{p['slug']}/index.html",
                   layout(lang, c["title"], body, 1, f"research/{p['slug']}/", c["summary"]))
 
+        at(pre + "join/index.html")
         j = PAGES["join"][lang]
         body = f"""<article class="article">
   <h1>{j['title']}</h1>
@@ -150,6 +184,7 @@ def build():
 </article>"""
         write(pre + "join/index.html", layout(lang, j["title"], body, 2, "join/", j["lead"]))
 
+        at("404.html")
         nf = PAGES["404"][lang]
         if lang == "en":
             write("404.html", layout(lang, "404", f'<section class="page-head"><h1>404</h1><p class="lead">{nf}</p></section>', -1, "", nf))
@@ -164,5 +199,15 @@ def build():
 
 
 if __name__ == "__main__":
-    build()
-    print("built")
+    import sys
+    if len(sys.argv) == 3 and sys.argv[1] == "--relative":
+        RELATIVE = True
+        OUT = os.path.abspath(sys.argv[2])
+        build()
+        for f in ["assets/style.css", "favicon.svg"]:
+            os.makedirs(os.path.dirname(os.path.join(OUT, f)) or OUT, exist_ok=True)
+            shutil.copy(os.path.join(ROOT, f), os.path.join(OUT, f))
+        print("built preview in", OUT)
+    else:
+        build()
+        print("built")
