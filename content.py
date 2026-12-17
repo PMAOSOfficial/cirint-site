@@ -2,7 +2,7 @@
 
 SITE = {
     "domain": "https://cirint.com",
-    "email": "hello@cirint.com",
+    "email": "admin@cirint.com",
     "en": {"name": "Circuit Intelligence", "short": "CirInt",
            "footer": "© 2026 Circuit Intelligence"},
     "zh": {"name": "Circuit Intelligence", "short": "CirInt",
@@ -436,7 +436,7 @@ PAGES = {
 <h2>Partners</h2>
 <p>If you make devices and want software for a new board, we would like to hear from you. Bring the board, the schematics and the vendor drivers; we will bring the factory.</p>
 <h2>Get in touch</h2>
-<p>Write to <a href="mailto:hello@cirint.com">hello@cirint.com</a> with a few lines about what you have built.</p>
+<p>Write to <a href="mailto:admin@cirint.com">admin@cirint.com</a> with a few lines about what you have built.</p>
 """,
         },
         "zh": {
@@ -453,7 +453,7 @@ PAGES = {
 <h2>合作伙伴</h2>
 <p>如果你在做硬件产品，需要为一块新板子做软件，欢迎联系我们。带上板子、原理图和原厂驱动，工厂我们来出。</p>
 <h2>联系我们</h2>
-<p>写信到 <a href="mailto:hello@cirint.com">hello@cirint.com</a>，简单说说你做过什么。</p>
+<p>写信到 <a href="mailto:admin@cirint.com">admin@cirint.com</a>，简单说说你做过什么。</p>
 """,
         },
     },
