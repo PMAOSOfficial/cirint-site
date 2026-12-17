@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>嵌入式软件工厂 · CirInt</title>
+<meta name="description" content="为一块新板子做软件，今天仍然靠手艺。我们要把它变成一座工厂：新产品和资料进来，签好名、能追溯的软件出去，而且每做完一款，下一款就更快。">
+<link rel="canonical" href="https://cirint.com/zh/research/embedded-software-factory/">
+<link rel="alternate" hreflang="zh-CN" href="https://cirint.com/zh/research/embedded-software-factory/">
+<link rel="alternate" hreflang="en" href="https://cirint.com/research/embedded-software-factory/">
+<meta property="og:title" content="嵌入式软件工厂 · CirInt">
+<meta property="og:description" content="为一块新板子做软件，今天仍然靠手艺。我们要把它变成一座工厂：新产品和资料进来，签好名、能追溯的软件出去，而且每做完一款，下一款就更快。">
+<meta property="og:url" content="https://cirint.com/zh/research/embedded-software-factory/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/zh/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M9 16h6l3-5h5M18 21h5M15 16l3 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="11" r="1.9" fill="currentColor"/><circle cx="23" cy="21" r="1.9" fill="currentColor"/><circle cx="9" cy="16" r="1.9" fill="currentColor"/></svg><span>Circuit Intelligence</span></a>
+  <nav><a href="/zh/">首页</a><a href="/zh/research/" aria-current="page">研究</a><a href="/zh/join/">加入我们</a><a class="lang" href="/research/embedded-software-factory/" hreflang="en">English</a></nav>
+</header>
+<main>
+<article class="article">
+  <a class="back" href="/zh/research/">← 全部研究</a>
+  <h1>嵌入式软件工厂</h1>
+  <p class="meta"><time datetime="2026-12">2026 年 12 月</time></p>
+  <p class="lead">为一块新板子做软件，今天仍然靠手艺。我们要把它变成一座工厂：新产品和资料进来，签好名、能追溯的软件出去，而且每做完一款，下一款就更快。</p>
+  
+<p>每一款新的摄像头、屏幕、功能机或车载屏，出货前都要一样东西：真正能在<em>这块</em>板子上跑起来的软件。今天这件事靠少数资深工程师完成：读器件手册、翻原厂驱动、在真机上一轮轮调参数。他们学到的东西大多留在自己脑子里，下一款产品几乎又从零开始。</p>
+<p>我们认为 AI 能改变这件事，但不是靠更快地写更多代码。嵌入式开发难的不是敲代码，而是弄清一颗芯片到底是什么样，并证明做出来的东西是对的。所以我们造的是一座工厂，而不是一个助手。</p>
+<h2>十个工段</h2>
+<p>一件产品依次走过十个工段。每个工段都有明确的输入、明确的产出、一个负责人，以及一条机器能检查的“合格”标准。</p>
+<ol>
+<li><b>规格包。</b>要做到什么、这是什么产品、还缺哪些资料。</li>
+<li><b>板卡画像。</b>板上实际有什么，靠上板探测确认，而不是照着原理图假设。</li>
+<li><b>选型方案。</b>每个部件只有三种走法：复用、改参、新写。能复用就不新写。</li>
+<li><b>待验源码。</b>设备树、配置，必要时才写新驱动。</li>
+<li><b>功能合格固件。</b>用可复现构建、静态门禁、仿真和真机在环测试证明功能正确。</li>
+<li><b>发布候选。</b>屏幕时序、摄像头 ISP、性能功耗调到稳健的最优点，然后冻结。</li>
+<li><b>长稳合格件。</b>这一站不加工，只证明它能一直稳定。</li>
+<li><b>放行。</b>按风险高低决定由谁拍板。</li>
+<li><b>签名成品。</b>只给测过的那一份签名，并小步放量。</li>
+<li><b>现场运行。</b>设备回传的数据被分诊，并和上一版本对照。</li>
+</ol>
+<h2>地基是知识</h2>
+<p>所有工段下面是一层共享的知识库：从器件手册、原厂代码，尤其是真机实测中提炼出的结论。每个工段都从这里取，每次失败都往这里存。地基越厚，上面越快。</p>
+<p>我们追求的结果可以说得很简单：产品能追溯、能退回上一个签名版本，而且工厂每做完一款，下一款占用的真机时间就更少。</p>
+
+</article>
+</main>
+<footer class="foot">
+  <span>© 2026 Circuit Intelligence</span>
+  <a href="mailto:hello@cirint.com">hello@cirint.com</a>
+</footer>
+</body>
+</html>

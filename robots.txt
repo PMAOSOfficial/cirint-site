@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cirint.com/sitemap.xml

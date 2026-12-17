@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每次失败都要换回东西 · CirInt</title>
+<meta name="description" content="什么都没留下的失败一定会再发生。每一类失败如何换成可复用的东西，以及为什么真机实测高于其他一切来源。">
+<link rel="canonical" href="https://cirint.com/zh/research/every-failure-buys-something-back/">
+<link rel="alternate" hreflang="zh-CN" href="https://cirint.com/zh/research/every-failure-buys-something-back/">
+<link rel="alternate" hreflang="en" href="https://cirint.com/research/every-failure-buys-something-back/">
+<meta property="og:title" content="每次失败都要换回东西 · CirInt">
+<meta property="og:description" content="什么都没留下的失败一定会再发生。每一类失败如何换成可复用的东西，以及为什么真机实测高于其他一切来源。">
+<meta property="og:url" content="https://cirint.com/zh/research/every-failure-buys-something-back/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/zh/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M9 16h6l3-5h5M18 21h5M15 16l3 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="11" r="1.9" fill="currentColor"/><circle cx="23" cy="21" r="1.9" fill="currentColor"/><circle cx="9" cy="16" r="1.9" fill="currentColor"/></svg><span>Circuit Intelligence</span></a>
+  <nav><a href="/zh/">首页</a><a href="/zh/research/" aria-current="page">研究</a><a href="/zh/join/">加入我们</a><a class="lang" href="/research/every-failure-buys-something-back/" hreflang="en">English</a></nav>
+</header>
+<main>
+<article class="article">
+  <a class="back" href="/zh/research/">← 全部研究</a>
+  <h1>每次失败都要换回东西</h1>
+  <p class="meta"><time datetime="2026-12">2026 年 12 月</time></p>
+  <p class="lead">什么都没留下的失败一定会再发生。每一类失败如何换成可复用的东西，以及为什么真机实测高于其他一切来源。</p>
+  
+<p>失败是工厂里最贵的产出，所以每一次失败都必须换回点东西。换回什么，取决于为什么失败。</p>
+<ul>
+<li><b>手册没写或写错</b> → 一张知识卡片，并用真机定案。同样的坑不踩第二次。</li>
+<li><b>参数不稳</b> → 一份已验证配置。下次从确定能用的值出发，少调几轮。</li>
+<li><b>验收漏掉了</b> → 一条新用例。同类问题以后在更前面就被拦下。</li>
+<li><b>做法不对</b> → 对某台设备的一处改进，证明有效后合并。所有用它的工段一起变好。</li>
+<li><b>只是个窍门</b> → 写进本工段的工段笔记。窍门反复出现，再写进设备。</li>
+</ul>
+<p>如果哪样都不需要，就写明理由。“没什么可学的”也是一个需要说清楚的判断。</p>
+<h2>证据像爬楼梯</h2>
+<p>嵌入式知识的来源经常互相矛盾。我们按可信程度从低到高排序：</p>
+<ol>
+<li>AI 推断</li>
+<li>黑盒观测</li>
+<li>方案公司代码</li>
+<li>原厂代码</li>
+<li>手册与勘误</li>
+<li>真机实测</li>
+</ol>
+<p>说法打架时，真机定案。久而久之，知识库里沉淀的不是对硬件的看法，而是关于硬件的、有记录的事实。</p>
+
+</article>
+</main>
+<footer class="foot">
+  <span>© 2026 Circuit Intelligence</span>
+  <a href="mailto:hello@cirint.com">hello@cirint.com</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Judge Is Not the Worker · CirInt</title>
+<meta name="description" content="In our factory, AI does the work and machines do the judging, and the AI cannot change the judge. Why we split every tool into process equipment and inspection equipment.">
+<link rel="canonical" href="https://cirint.com/research/the-judge-is-not-the-worker/">
+<link rel="alternate" hreflang="en" href="https://cirint.com/research/the-judge-is-not-the-worker/">
+<link rel="alternate" hreflang="zh-CN" href="https://cirint.com/zh/research/the-judge-is-not-the-worker/">
+<meta property="og:title" content="The Judge Is Not the Worker · CirInt">
+<meta property="og:description" content="In our factory, AI does the work and machines do the judging, and the AI cannot change the judge. Why we split every tool into process equipment and inspection equipment.">
+<meta property="og:url" content="https://cirint.com/research/the-judge-is-not-the-worker/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M9 16h6l3-5h5M18 21h5M15 16l3 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="11" r="1.9" fill="currentColor"/><circle cx="23" cy="21" r="1.9" fill="currentColor"/><circle cx="9" cy="16" r="1.9" fill="currentColor"/></svg><span>Circuit Intelligence</span></a>
+  <nav><a href="/">Home</a><a href="/research/" aria-current="page">Research</a><a href="/join/">Join Us</a><a class="lang" href="/zh/research/the-judge-is-not-the-worker/" hreflang="zh-CN">中文</a></nav>
+</header>
+<main>
+<article class="article">
+  <a class="back" href="/research/">← All research</a>
+  <h1>The Judge Is Not the Worker</h1>
+  <p class="meta"><time datetime="2026-12">December 2026</time></p>
+  <p class="lead">In our factory, AI does the work and machines do the judging, and the AI cannot change the judge. Why we split every tool into process equipment and inspection equipment.</p>
+  
+<p>Ask a model whether its own code is correct and it will usually say yes. That is not a property of any particular model; it is what happens whenever the worker also grades the work. So the first design rule of the factory is a separation of powers.</p>
+<h2>Two kinds of equipment</h2>
+<p><b>Process equipment</b> tells the AI how to do a job: parse a datasheet, probe a board, match an upstream driver, generate a device tree, tune display timing, tune a camera ISP, package a release. Each is a written procedure the AI follows. Process equipment is allowed to improve itself, but only after it proves the new version is better.</p>
+<p><b>Inspection equipment</b> decides whether the job was done right: reproducible builds, static gates, simulation, a farm of real boards for hardware-in-the-loop tests, observability capture, long-duration stress tests, a security sandbox, an evaluation set for the factory itself, and an evidence store that signs releases. Only people can change inspection equipment. If the AI could edit it, it would be marking its own exam.</p>
+<h2>Nobody declares victory</h2>
+<p>An AI saying "done" counts for nothing. A station is passed when the inspection equipment, and where the risk calls for it a person, says so. The verdict is recorded with what went in, which versions, and who checked it.</p>
+<p>Each piece of equipment exists exactly once and is borrowed by the stations that need it. When a tool gets better, every station that uses it gets better at the same time, which is a large part of why the factory speeds up.</p>
+
+</article>
+</main>
+<footer class="foot">
+  <span>© 2026 Circuit Intelligence</span>
+  <a href="mailto:hello@cirint.com">hello@cirint.com</a>
+</footer>
+</body>
+</html>

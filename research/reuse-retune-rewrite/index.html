@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reuse, Retune, Rewrite · CirInt</title>
+<meta name="description" content="The cheapest driver is the one you don&#x27;t write. How the factory decides, component by component, whether to reuse proven code, change its parameters, or write something new.">
+<link rel="canonical" href="https://cirint.com/research/reuse-retune-rewrite/">
+<link rel="alternate" hreflang="en" href="https://cirint.com/research/reuse-retune-rewrite/">
+<link rel="alternate" hreflang="zh-CN" href="https://cirint.com/zh/research/reuse-retune-rewrite/">
+<meta property="og:title" content="Reuse, Retune, Rewrite · CirInt">
+<meta property="og:description" content="The cheapest driver is the one you don&#x27;t write. How the factory decides, component by component, whether to reuse proven code, change its parameters, or write something new.">
+<meta property="og:url" content="https://cirint.com/research/reuse-retune-rewrite/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M9 16h6l3-5h5M18 21h5M15 16l3 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="11" r="1.9" fill="currentColor"/><circle cx="23" cy="21" r="1.9" fill="currentColor"/><circle cx="9" cy="16" r="1.9" fill="currentColor"/></svg><span>Circuit Intelligence</span></a>
+  <nav><a href="/">Home</a><a href="/research/" aria-current="page">Research</a><a href="/join/">Join Us</a><a class="lang" href="/zh/research/reuse-retune-rewrite/" hreflang="zh-CN">中文</a></nav>
+</header>
+<main>
+<article class="article">
+  <a class="back" href="/research/">← All research</a>
+  <h1>Reuse, Retune, Rewrite</h1>
+  <p class="meta"><time datetime="2026-12">December 2026</time></p>
+  <p class="lead">The cheapest driver is the one you don't write. How the factory decides, component by component, whether to reuse proven code, change its parameters, or write something new.</p>
+  
+<p>Most of the code a new board needs already exists somewhere: upstream in the kernel, in a vendor's reference design, in a previous product. The question is never "can the AI write a driver?" It is "should anyone write one at all?"</p>
+<h2>Three answers, in order of preference</h2>
+<ul>
+<li><b>Reuse.</b> A proven driver or configuration fits as is. This is the default and the goal.</li>
+<li><b>Retune.</b> The code is right but the parameters are not: timing, voltages, register values, ISP settings. We change numbers, not logic.</li>
+<li><b>Rewrite.</b> Only when nothing proven fits do we generate new code, and new code then faces the strictest inspection in the line.</li>
+</ul>
+<h2>Deciding needs facts, not guesses</h2>
+<p>Picking the right answer depends on knowing what is actually on the board. That is why selection comes after the board has been probed on real hardware, not just read off a schematic. When sources disagree (the datasheet says one thing, the vendor code another) the factory designs a small experiment and lets the real board settle it.</p>
+<p>Over time, the share of components that land on "reuse" or "retune" is one of the clearest signs that the factory is learning. By the twentieth product, we expect more than half of projects to be reuse or parameter changes only.</p>
+
+</article>
+</main>
+<footer class="foot">
+  <span>© 2026 Circuit Intelligence</span>
+  <a href="mailto:hello@cirint.com">hello@cirint.com</a>
+</footer>
+</body>
+</html>

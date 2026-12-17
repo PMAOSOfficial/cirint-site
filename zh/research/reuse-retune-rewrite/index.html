@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>复用、改参、新写 · CirInt</title>
+<meta name="description" content="最便宜的驱动是不用写的那个。工厂如何逐个部件决定：复用验证过的代码、只改参数，还是新写。">
+<link rel="canonical" href="https://cirint.com/zh/research/reuse-retune-rewrite/">
+<link rel="alternate" hreflang="zh-CN" href="https://cirint.com/zh/research/reuse-retune-rewrite/">
+<link rel="alternate" hreflang="en" href="https://cirint.com/research/reuse-retune-rewrite/">
+<meta property="og:title" content="复用、改参、新写 · CirInt">
+<meta property="og:description" content="最便宜的驱动是不用写的那个。工厂如何逐个部件决定：复用验证过的代码、只改参数，还是新写。">
+<meta property="og:url" content="https://cirint.com/zh/research/reuse-retune-rewrite/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/zh/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M9 16h6l3-5h5M18 21h5M15 16l3 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="11" r="1.9" fill="currentColor"/><circle cx="23" cy="21" r="1.9" fill="currentColor"/><circle cx="9" cy="16" r="1.9" fill="currentColor"/></svg><span>Circuit Intelligence</span></a>
+  <nav><a href="/zh/">首页</a><a href="/zh/research/" aria-current="page">研究</a><a href="/zh/join/">加入我们</a><a class="lang" href="/research/reuse-retune-rewrite/" hreflang="en">English</a></nav>
+</header>
+<main>
+<article class="article">
+  <a class="back" href="/zh/research/">← 全部研究</a>
+  <h1>复用、改参、新写</h1>
+  <p class="meta"><time datetime="2026-12">2026 年 12 月</time></p>
+  <p class="lead">最便宜的驱动是不用写的那个。工厂如何逐个部件决定：复用验证过的代码、只改参数，还是新写。</p>
+  
+<p>一块新板子需要的代码，大部分其实已经存在：在内核上游，在原厂参考设计里，在上一款产品里。问题从来不是“AI 能不能写驱动”，而是“到底需不需要有人去写”。</p>
+<h2>三种走法，按优先级排</h2>
+<ul>
+<li><b>复用。</b>验证过的驱动或配置原样适用。这是默认选项，也是目标。</li>
+<li><b>改参。</b>代码是对的，参数不对：时序、电压、寄存器值、ISP 参数。只改数字，不改逻辑。</li>
+<li><b>新写。</b>只有没有任何验证过的方案能用时，才生成新代码，而新代码要接受整条线上最严格的检验。</li>
+</ul>
+<h2>做决定靠事实，不靠猜</h2>
+<p>选对走法，前提是知道板上实际有什么。所以选型排在上板探测之后，而不是只看原理图。当资料之间互相打架，比如手册说一套、原厂代码做一套，工厂会设计一个小实验，让真板子来定案。</p>
+<p>落在“复用”和“改参”上的部件比例，是工厂在学习的最清楚的信号之一。到第 20 款产品，我们期望一半以上的项目只需复用或改参数。</p>
+
+</article>
+</main>
+<footer class="foot">
+  <span>© 2026 Circuit Intelligence</span>
+  <a href="mailto:hello@cirint.com">hello@cirint.com</a>
+</footer>
+</body>
+</html>
