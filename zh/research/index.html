@@ -4,71 +4,65 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>研究 · CirInt</title>
-<meta name="description" content="关于我们如何为硬件造软件的笔记：工厂背后的想法，以及运转中学到的东西。">
+<meta name="description" content="当芯片、内存或外设发生变化，软件需要改多少？我们研究如何复用已有的驱动，并在目标设备上验证每一次改动。">
 <link rel="canonical" href="https://cirint.com/zh/research/">
 <link rel="alternate" hreflang="zh-CN" href="https://cirint.com/zh/research/">
 <link rel="alternate" hreflang="en" href="https://cirint.com/research/">
 <meta property="og:title" content="研究 · CirInt">
-<meta property="og:description" content="关于我们如何为硬件造软件的笔记：工厂背后的想法，以及运转中学到的东西。">
+<meta property="og:description" content="当芯片、内存或外设发生变化，软件需要改多少？我们研究如何复用已有的驱动，并在目标设备上验证每一次改动。">
 <meta property="og:url" content="https://cirint.com/zh/research/">
 <meta property="og:type" content="website">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
+
+
 </head>
-<body>
+<body class="interior">
 <header class="top">
-  <a class="brand" href="/zh/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M9 16h6l3-5h5M18 21h5M15 16l3 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="11" r="1.9" fill="currentColor"/><circle cx="23" cy="21" r="1.9" fill="currentColor"/><circle cx="9" cy="16" r="1.9" fill="currentColor"/></svg><span>Circuit Intelligence</span></a>
+  <a class="brand" href="/zh/"><svg viewBox="0 0 1060 220" width="148" role="img" aria-label="cirint"><g transform="translate(-31 -85)"><g fill="#061d42"><path d="M155 124H134C24 124-9 270 90 270H120L130 229H104C58 229 78 162 127 162H146ZM207 124H231Q246 124 241 139L238 151Q235 162 222 162H198ZM183 229H218Q231 229 228 242L224 258Q221 270 207 270H173Z"/></g><path fill="#00afff" d="M152 87H216C231 87 230 109 215 109H204L161 283H173C188 283 186 304 173 304H110C95 304 97 283 111 283H123L165 109H151C136 109 138 87 152 87Z"/></g><g transform="translate(-110 -58)"><g fill="#061d42"><path d="M519 124H552Q567 124 563 139L560 150Q557 162 544 162H488C429 162 418 227 469 227H531Q545 227 541 242L537 259Q534 271 520 271H452C348 271 368 124 519 124Z"/>
+<path d="M600 124H624Q638 124 634 139L608 259Q605 271 592 271H568Q554 271 557 257L583 137Q586 124 600 124Z M737 123H760Q774 123 770 139L767 151Q764 162 751 162H727Q700 162 694 187L679 258Q676 271 664 271H639Q625 271 628 258L646 176Q658 123 737 123Z M806 124H830Q845 124 841 139L815 259Q812 271 799 271H775Q760 271 763 257L790 137Q793 124 806 124Z M845 271Q831 271 835 256L850 190C860 145 892 122 945 122C1000 122 1030 149 1018 199L1005 258Q1002 271 989 271H965Q951 271 954 257L968 195C976 153 909 154 900 192L886 258Q883 271 871 271Z M1078 80H1101Q1114 80 1110 94L1106 114Q1104 122 1112 122H1155Q1169 122 1165 137L1162 149Q1159 161 1147 161H1101Q1095 161 1094 168L1087 201Q1081 226 1111 226H1155Q1169 226 1165 240L1161 258Q1158 270 1145 270H1095Q1020 270 1037 200L1060 94Q1063 80 1078 80Z"/></g>
+<path fill="#00afff" d="M614 65H635Q650 65 646 80L642 97Q639 111 625 111H604Q590 111 593 97L597 79Q600 65 614 65Z M821 65H842Q857 65 853 80L849 97Q846 111 832 111H811Q797 111 800 97L804 79Q807 65 821 65Z"/></g></svg></a>
   <nav><a href="/zh/">首页</a><a href="/zh/research/" aria-current="page">研究</a><a href="/zh/join/">加入我们</a><a class="lang" href="/research/" hreflang="en">English</a></nav>
 </header>
 <main>
-<section class="page-head"><h1>研究</h1><p class="lead">关于我们如何为硬件造软件的笔记：工厂背后的想法，以及运转中学到的东西。</p></section>
-<ul class="posts">
-<li class="post">
-  <a class="post-title" href="/zh/research/embedded-software-factory/">嵌入式软件工厂</a>
-  <time datetime="2026-12">2026 年 12 月</time>
-  <p>为一块新板子做软件，今天仍然靠手艺。我们要把它变成一座工厂：新产品和资料进来，签好名、能追溯的软件出去，而且每做完一款，下一款就更快。</p>
-  <a class="more" href="/zh/research/embedded-software-factory/">阅读全文 →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/zh/research/the-judge-is-not-the-worker/">裁判不下场</a>
-  <time datetime="2026-12">2026 年 12 月</time>
-  <p>在我们的工厂里，AI 负责干活，机器负责判定，而 AI 改不了裁判。这就是为什么每件工具都被分成加工设备和检验设备。</p>
-  <a class="more" href="/zh/research/the-judge-is-not-the-worker/">阅读全文 →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/zh/research/reuse-retune-rewrite/">复用、改参、新写</a>
-  <time datetime="2026-12">2026 年 12 月</time>
-  <p>最便宜的驱动是不用写的那个。工厂如何逐个部件决定：复用验证过的代码、只改参数，还是新写。</p>
-  <a class="more" href="/zh/research/reuse-retune-rewrite/">阅读全文 →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/zh/research/only-what-passed-moves-on/">合格才入库</a>
-  <time datetime="2026-12">2026 年 12 月</time>
-  <p>下一站只能领检验合格并入库的件。五种判定结果，每个件都有指纹，退回时前面做好的不白做。</p>
-  <a class="more" href="/zh/research/only-what-passed-moves-on/">阅读全文 →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/zh/research/every-failure-buys-something-back/">每次失败都要换回东西</a>
-  <time datetime="2026-12">2026 年 12 月</time>
-  <p>什么都没留下的失败一定会再发生。每一类失败如何换成可复用的东西，以及为什么真机实测高于其他一切来源。</p>
-  <a class="more" href="/zh/research/every-failure-buys-something-back/">阅读全文 →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/zh/research/a-factory-that-improves-itself/">会自我迭代的工厂</a>
-  <time datetime="2026-12">2026 年 12 月</time>
-  <p>工厂每周问自己一次：该改什么。任何人都可以提改进，但要在没见过的题目上证明有效，而且永远不能改裁判。</p>
-  <a class="more" href="/zh/research/a-factory-that-improves-itself/">阅读全文 →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/zh/research/why-it-compounds/">为什么越做越快</a>
-  <time datetime="2026-12">2026 年 12 月</time>
-  <p>模型、提示词和流程图都抄得走，真板子、真项目留下的记录抄不走。第 1、5、10、20 款产品分别要证明什么。</p>
-  <a class="more" href="/zh/research/why-it-compounds/">阅读全文 →</a>
-</li>
-</ul>
+<section class="page-head"><h1>研究</h1><p class="lead">当芯片、内存或外设发生变化，软件需要改多少？我们研究如何复用已有的驱动，并在目标设备上验证每一次改动。</p></section>
+<section id="line"><h2>从一块新板到一份可追溯的固件</h2><p>以更换显示屏为例，选择工段，查看每一步的判断依据。以下为流程示意。</p>
+    <div class="machine"><div class="rail"><button aria-pressed="false" aria-label="P1 明确规格">P1</button><button aria-pressed="false" aria-label="P2 探测板卡">P2</button><button aria-pressed="true" aria-label="P3 选择适配路径">P3</button><button aria-pressed="false" aria-label="P4 准备源码">P4</button><button aria-pressed="false" aria-label="P5 验证功能">P5</button><button aria-pressed="false" aria-label="P6 冻结版本">P6</button><button aria-pressed="false" aria-label="P7 长稳测试">P7</button><button aria-pressed="false" aria-label="P8 审核放行">P8</button><button aria-pressed="false" aria-label="P9 签名交付">P9</button><button aria-pressed="false" aria-label="P10 跟踪现场">P10</button></div><div aria-live="polite"><section class="stage" hidden><small>工段 01 / 10</small><h3>明确规格</h3>
+        <div class="io">输入 · 产品需求与屏幕手册　→　产出 · 规格包</div><div>列出分辨率、刷新率、供电和初始化时序，标明每条要求的资料来源。</div>
+        <div class="gate"><b>验收与返工</b>　缺少复位时序时，先补齐厂商资料。</div>
+        <a href="/zh/research/embedded-software-factory/">相关笔记 · 嵌入式软件工厂 ↗</a></section><section class="stage" hidden><small>工段 02 / 10</small><h3>探测板卡</h3>
+        <div class="io">输入 · 规格包与样板　→　产出 · 板卡画像</div><div>在样板上核对屏幕型号、接口和复位引脚，记录实物与图纸的差异。</div>
+        <div class="gate"><b>验收与返工</b>　器件标识不符时，先确认板卡版本。</div>
+        <a href="/zh/research/embedded-software-factory/">相关笔记 · 嵌入式软件工厂 ↗</a></section><section class="stage" ><small>工段 03 / 10</small><h3>选择适配路径</h3>
+        <div class="io">输入 · 板卡画像和已有驱动　→　产出 · 逐项适配方案</div><div><div class="choices" role="group" aria-label="切换屏幕条件"><button aria-pressed="false">同型号同配置</button><button aria-pressed="true">时序有变化</button><button aria-pressed="false">新控制器</button></div><div aria-live="polite"><p hidden>复用驱动。器件、接线和时序都与已验证方案一致，保留原驱动，仍需在新板上复测。</p><p >调整参数。原驱动支持这款屏幕，但复位后需要等待更久。先改初始化延时，再测试冷启动。</p><p hidden>开发驱动。确认现有驱动不支持新的指令集后，才由 AI 辅助编写缺失的控制逻辑，再交给独立测试。</p></div></div>
+        <div class="gate"><b>验收与返工</b>　没有足够证据时，返回板卡探测，不能仅按型号放行。</div>
+        <a href="/zh/research/reuse-retune-rewrite/">相关笔记 · 复用、改参、新写 ↗</a></section><section class="stage" hidden><small>工段 04 / 10</small><h3>准备源码</h3>
+        <div class="io">输入 · 适配方案　→　产出 · 待验源码</div><div>落实设备树、引脚和驱动配置，记录每一处改动。</div>
+        <aside hidden class="repair">白屏复现 → 退回 P4 修正时序，保留故障记录。 <button>重新验证 →</button></aside><div class="gate"><b>验收与返工</b>　核对改动范围，超出选型依据时回到 P3。</div>
+        <a href="/zh/research/reuse-retune-rewrite/">相关笔记 · 复用、改参、新写 ↗</a></section><section class="stage" hidden><small>工段 05 / 10</small><h3>验证功能</h3>
+        <div class="io">输入 · 源码与测试用例　→　产出 · 通过功能测试的固件</div><div>构建固件，在真机上反复冷启动，用测试图检查颜色、方向和首帧。</div>
+        <button class="fault">模拟白屏返工</button><div class="gate"><b>验收与返工</b>　若偶发白屏，保留日志，回到 P4 修正后重测。</div>
+        <a href="/zh/research/the-judge-is-not-the-worker/">相关笔记 · 裁判不下场 ↗</a></section><section class="stage" hidden><small>工段 06 / 10</small><h3>冻结版本</h3>
+        <div class="io">输入 · 功能合格的固件　→　产出 · 候选版本</div><div>对比刷新时序、显示效果和功耗，冻结满足约束的配置。</div>
+        <div class="gate"><b>验收与返工</b>　若功耗超出预算，重新调优并复测受影响的功能。</div>
+        <a href="/zh/research/only-what-passed-moves-on/">相关笔记 · 合格才入库 ↗</a></section><section class="stage" hidden><small>工段 07 / 10</small><h3>长稳测试</h3>
+        <div class="io">输入 · 冻结的候选版本　→　产出 · 稳定性报告</div><div>保持版本不变，循环休眠、唤醒和刷新，记录异常。</div>
+        <div class="gate"><b>验收与返工</b>　唤醒黑屏时退回修复，修改后的版本重新计测。</div>
+        <a href="/zh/research/only-what-passed-moves-on/">相关笔记 · 合格才入库 ↗</a></section><section class="stage" hidden><small>工段 08 / 10</small><h3>审核放行</h3>
+        <div class="io">输入 · 测试报告和变更记录　→　产出 · 放行决定</div><div>按变更风险确定审核人，检查未解决的问题和回退方案。</div>
+        <div class="gate"><b>验收与返工</b>　缺少测试记录时退回补测，未测不能算通过。</div>
+        <a href="/zh/research/only-what-passed-moves-on/">相关笔记 · 合格才入库 ↗</a></section><section class="stage" hidden><small>工段 09 / 10</small><h3>签名交付</h3>
+        <div class="io">输入 · 已放行的候选版本　→　产出 · 可追溯的签名固件</div><div>核对文件指纹，只给通过测试的版本签名，分批部署。</div>
+        <div class="gate"><b>验收与返工</b>　指纹不同就停止签名，重新确认版本。</div>
+        <a href="/zh/research/only-what-passed-moves-on/">相关笔记 · 合格才入库 ↗</a></section><section class="stage" hidden><small>工段 10 / 10</small><h3>跟踪现场</h3>
+        <div class="io">输入 · 现场记录与上一版本基线　→　产出 · 回归用例与适配经验</div><div>比较升级前后的显示异常，将可复现的故障加入下一块板的测试用例。</div>
+        <div class="gate"><b>验收与返工</b>　若出现严重回归，先恢复上一个签名版本，再定位原因。</div>
+        <a href="/zh/research/every-failure-buys-something-back/">相关笔记 · 每次失败都要换回东西 ↗</a></section></div>
+    <div class="walk"><button disabled>← 上一步</button><button data-next="下一步" data-reset="回到起点">下一步 →</button></div></div></section>
+    <script src="/assets/line.js" defer></script><section id="notes"><h2 class="label">工厂研究笔记</h2><ol class="timeline"><li><a href="/zh/research/embedded-software-factory/"><time datetime="2026-12">2026 年 12 月</time><strong><mark>新</mark>嵌入式软件工厂</strong><span>从板卡资料到可追溯的签名固件，我们计划如何复用真机验证过的经验，减少下一块板卡的适配工作。</span></a></li><li><a href="/zh/research/the-judge-is-not-the-worker/"><time datetime="2026-12">2026 年 12 月</time><strong>裁判不下场</strong><span>在我们的工厂里，AI 负责干活，机器负责判定，而 AI 改不了裁判。这就是为什么每件工具都被分成加工设备和检验设备。</span></a></li><li><a href="/zh/research/reuse-retune-rewrite/"><time datetime="2026-12">2026 年 12 月</time><strong>复用、改参、新写</strong><span>最便宜的驱动是不用写的那个。工厂如何逐个部件决定：复用验证过的代码、只改参数，还是新写。</span></a></li><li><a href="/zh/research/only-what-passed-moves-on/"><time datetime="2026-12">2026 年 12 月</time><strong>合格才入库</strong><span>下一站只能领检验合格并入库的件。五种判定结果，每个件都有指纹，退回时前面做好的不白做。</span></a></li><li><a href="/zh/research/every-failure-buys-something-back/"><time datetime="2026-12">2026 年 12 月</time><strong>每次失败都要换回东西</strong><span>什么都没留下的失败一定会再发生。每一类失败如何换成可复用的东西，以及为什么真机实测高于其他一切来源。</span></a></li><li><a href="/zh/research/a-factory-that-improves-itself/"><time datetime="2026-12">2026 年 12 月</time><strong>会自我迭代的工厂</strong><span>工厂每周问自己一次：该改什么。任何人都可以提改进，但要在没见过的题目上证明有效，而且永远不能改裁判。</span></a></li><li><a href="/zh/research/why-it-compounds/"><time datetime="2026-12">2026 年 12 月</time><strong>为什么越做越快</strong><span>模型、提示词和流程图都抄得走，真板子、真项目留下的记录抄不走。第 1、5、10、20 款产品分别要证明什么。</span></a></li></ol></section>
 </main>
 <footer class="foot">
-  <span>© 2026 Circuit Intelligence</span>
+  <span><svg viewBox="25 82 225 226" width="30" aria-hidden="true"><g fill="#061d42"><path d="M155 124H134C24 124-9 270 90 270H120L130 229H104C58 229 78 162 127 162H146ZM207 124H231Q246 124 241 139L238 151Q235 162 222 162H198ZM183 229H218Q231 229 228 242L224 258Q221 270 207 270H173Z"/></g><path fill="#00afff" d="M152 87H216C231 87 230 109 215 109H204L161 283H173C188 283 186 304 173 304H110C95 304 97 283 111 283H123L165 109H151C136 109 138 87 152 87Z"/></svg>© 2026 Circuit Intelligence</span>
   <a href="mailto:admin@cirint.com">admin@cirint.com</a>
 </footer>
 </body>

@@ -50,7 +50,7 @@ POSTS = [
         "en": {
             "date": DATE_EN,
             "title": "An Embedded Software Factory",
-            "summary": "Bringing up software for a new device is still mostly craft. We are turning it into a factory: a new board and its documents go in, signed and traceable firmware comes out, and every product leaves the line faster than the one before.",
+            "summary": "How we plan to turn board documentation into signed, traceable firmware and reuse verified findings to reduce work on the next board.",
             "body": """
 <p>Every new camera, display, feature phone or in-car screen needs the same thing before it can ship: software that actually works on <em>this</em> board. Today that work is done by a few experienced engineers reading datasheets, digging through vendor drivers and tuning parameters on real hardware. What they learn mostly stays in their heads. The next product starts almost from zero.</p>
 <p>We think AI changes what is possible here, but not by writing more code faster. The hard part of embedded work is not typing; it is knowing what is true about a particular piece of silicon, and proving that the result is right. So we are building a factory, not an assistant.</p>
@@ -76,7 +76,7 @@ POSTS = [
         "zh": {
             "date": DATE_ZH,
             "title": "嵌入式软件工厂",
-            "summary": "为一块新板子做软件，今天仍然靠手艺。我们要把它变成一座工厂：新产品和资料进来，签好名、能追溯的软件出去，而且每做完一款，下一款就更快。",
+            "summary": "从板卡资料到可追溯的签名固件，我们计划如何复用真机验证过的经验，减少下一块板卡的适配工作。",
             "body": """
 <p>每一款新的摄像头、屏幕、功能机或车载屏，出货前都要一样东西：真正能在<em>这块</em>板子上跑起来的软件。今天这件事靠少数资深工程师完成：读器件手册、翻原厂驱动、在真机上一轮轮调参数。他们学到的东西大多留在自己脑子里，下一款产品几乎又从零开始。</p>
 <p>我们认为 AI 能改变这件事，但不是靠更快地写更多代码。嵌入式开发难的不是敲代码，而是弄清一颗芯片到底是什么样，并证明做出来的东西是对的。所以我们造的是一座工厂，而不是一个助手。</p>
@@ -377,10 +377,10 @@ POSTS = [
 PAGES = {
     "home": {
         "en": {
-            "description": "Circuit Intelligence is building an AI software factory for embedded devices: new boards in, signed and traceable firmware out, faster with every product.",
-            "headline": "Circuit Intelligence is building an AI software factory for embedded devices.",
-            "intro": """<p>A new board and its documents go in. Signed, traceable firmware comes out. In between, AI does the work, machines and people do the judging, and every product leaves behind knowledge that makes the next one faster.</p>
-<p>Cameras, displays, feature phones, in-car screens: the knowledge it takes to bring up a board should compound, not walk out the door with the engineer who learned it.</p>""",
+            "description": "Circuit Intelligence develops AI systems for devices with limited memory, computing power and energy.",
+            "headline": "Circuit Intelligence is bringing AI to devices with limited memory and computing power.",
+            "intro": """<p>How much can a device do on its own? We study which decisions a device can make locally, when to call on the cloud, and how to keep essential functions running when the connection drops.</p>
+<p>To bring this work to different devices, we’re building an AI software factory. AI helps adapt firmware to each board. Engineers use independent tests on real hardware to decide what’s ready to ship.</p>""",
             "cta": "Bring us a board",
             "diagram": pipeline_svg(
                 ["Spec", "Board", "Select", "Source", "Verified", "Candidate", "Soak", "Approve", "Sign", "Field"],
@@ -397,10 +397,10 @@ PAGES = {
             ],
         },
         "zh": {
-            "description": "Circuit Intelligence 正在为嵌入式设备建造一座 AI 软件工厂：新板子进来，签好名、能追溯的固件出去，一款比一款快。",
-            "headline": "Circuit Intelligence 正在为嵌入式设备建造一座 AI 软件工厂。",
-            "intro": """<p>新板子和资料进来，签好名、能追溯的固件出去。中间由 AI 干活，由机器和人判定；每做完一款产品，留下的知识都让下一款更快。</p>
-<p>摄像头、屏幕、功能机、车载屏：点亮一块板子所需的知识应该越积越厚，而不是随着学会它的工程师一起离开。</p>""",
+            "description": "Circuit Intelligence 研究如何在内存、算力和能耗受限的设备上运行 AI。",
+            "headline": "Circuit Intelligence 致力于让内存和算力有限的设备也能用上 AI。",
+            "intro": """<p>一台设备靠自己能做多少事？我们研究哪些决策可以在本地完成，什么时候需要云端参与，以及断网后如何让关键功能继续运行。</p>
+<p>为了让这套方法适用于不同设备，我们正在构建一座嵌入式软件工厂。AI 协助为每块电路板适配固件，工程师依据独立的真机测试结果决定能否发布。</p>""",
             "cta": "带一块板子来找我们",
             "diagram": pipeline_svg(
                 ["规格包", "板卡画像", "选型方案", "待验源码", "功能合格", "发布候选", "长稳合格", "放行", "签名成品", "现场运行"],
@@ -462,3 +462,50 @@ PAGES = {
         "zh": "页面不存在。<a href=\"/zh/\">回到首页</a>。",
     },
 }
+
+LINE = {
+'zh': """Circuit Intelligence 正在研究如何让软件自主适配不同的硬件。
+换一块屏幕，原来的驱动还能用吗？我们正在构建一座 AI 嵌入式软件工厂。它从器件手册和板卡实测出发，逐个部件判断哪些代码可以沿用、哪些参数需要调整，何时才需要写新驱动。
+我们的目标是让这套方法适用于不同架构、内存和算力的设备。每一次适配，都要回到真实硬件上验证。
+探索十个工段
+从一块新板到一份可追溯的固件
+以更换显示屏为例，选择工段，查看每一步的判断依据。以下为流程示意。
+工段|输入|产出|验收与返工|上一步|下一步|回到起点|相关笔记|切换屏幕条件
+同型号同配置|时序有变化|新控制器
+复用驱动。器件、接线和时序都与已验证方案一致，保留原驱动，仍需在新板上复测。|调整参数。原驱动支持这款屏幕，但复位后需要等待更久。先改初始化延时，再测试冷启动。|开发驱动。确认现有驱动不支持新的指令集后，才由 AI 辅助编写缺失的控制逻辑，再交给独立测试。
+明确规格|产品需求与屏幕手册|列出分辨率、刷新率、供电和初始化时序，标明每条要求的资料来源。|规格包|缺少复位时序时，先补齐厂商资料。
+探测板卡|规格包与样板|在样板上核对屏幕型号、接口和复位引脚，记录实物与图纸的差异。|板卡画像|器件标识不符时，先确认板卡版本。
+选择适配路径|板卡画像和已有驱动|逐项比对控制器、连接方式与时序。|逐项适配方案|没有足够证据时，返回板卡探测，不能仅按型号放行。
+准备源码|适配方案|落实设备树、引脚和驱动配置，记录每一处改动。|待验源码|核对改动范围，超出选型依据时回到 P3。
+验证功能|源码与测试用例|构建固件，在真机上反复冷启动，用测试图检查颜色、方向和首帧。|通过功能测试的固件|若偶发白屏，保留日志，回到 P4 修正后重测。
+冻结版本|功能合格的固件|对比刷新时序、显示效果和功耗，冻结满足约束的配置。|候选版本|若功耗超出预算，重新调优并复测受影响的功能。
+长稳测试|冻结的候选版本|保持版本不变，循环休眠、唤醒和刷新，记录异常。|稳定性报告|唤醒黑屏时退回修复，修改后的版本重新计测。
+审核放行|测试报告和变更记录|按变更风险确定审核人，检查未解决的问题和回退方案。|放行决定|缺少测试记录时退回补测，未测不能算通过。
+签名交付|已放行的候选版本|核对文件指纹，只给通过测试的版本签名，分批部署。|可追溯的签名固件|指纹不同就停止签名，重新确认版本。
+跟踪现场|现场记录与上一版本基线|比较升级前后的显示异常，将可复现的故障加入下一块板的测试用例。|回归用例与适配经验|若出现严重回归，先恢复上一个签名版本，再定位原因。
+工厂研究笔记
+硬件识别与驱动选择|独立检验与放行|从故障中积累经验""",
+'en': """Circuit Intelligence is building AI that adapts software to new hardware.
+When a display changes, can the driver stay the same? Our embedded software factory compares datasheets with measurements from the board to decide what to reuse, what to retune and when a new driver is needed.
+Our goal is to bring this process to devices with different architectures, memory and compute budgets. Each adaptation needs to be verified on real hardware.
+Explore the ten stations
+From a new board to traceable firmware
+Follow a display replacement through the line. Select a station to inspect its decisions. This is an illustrative workflow.
+Station|Input|Output|Verification and rework|Back|Next|Start over|Related note|Choose a display
+Exact match|Timing change|New controller
+Reuse the driver. The part, wiring and timing match a verified design. Test the existing driver on the new board.|Retune the parameters. The panel needs a longer delay after reset. Adjust the initialization timing and repeat the cold-start test.|Write new code. If no existing driver supports the command set, AI helps implement the missing controls for independent testing.
+Define requirements|Product brief and datasheet|Trace resolution, refresh rate, power and initialization timing to their sources.|Specification|Request missing reset timings before proceeding.
+Probe the board|Specification and sample board|Check the panel identifier, interface and reset pin against the schematic.|Board profile|Resolve any mismatch in board revision.
+Choose a driver strategy|Board profile and available drivers|Compare controller support, wiring and timing.|Adaptation plan|Return to probing if evidence is incomplete. A matching part number alone is insufficient.
+Prepare source|Adaptation plan|Apply the device tree, pin and driver settings. Record each change.|Source for review|Revisit P3 if changes exceed the approved scope.
+Verify function|Source and test cases|Build firmware, repeat cold starts on hardware and inspect color, orientation and the first frame.|Functionally tested build|If the screen flashes white, save the logs and return to P4 for repair and retesting.
+Freeze the candidate|Functional build|Compare display timing, image quality and power draw. Freeze a configuration within budget.|Release candidate|If power exceeds the budget, retune and repeat affected tests.
+Test stability|Frozen candidate|Repeat sleep, wake and refresh cycles without changing the build.|Stability report|A blank screen on wake requires a fix and a fresh run.
+Review risk|Test reports and change history|Assign reviewers by risk and examine remaining issues and the rollback plan.|Release decision|Missing evidence requires another test.
+Sign and deploy|Approved candidate|Match the fingerprint to the tested build, sign it and release in stages.|Signed firmware|Stop signing if the fingerprints differ.
+Monitor in the field|Field reports and prior baseline|Compare display faults across versions. Turn reproducible failures into tests for the next board.|Regression cases and reusable findings|Roll back serious regressions to the previous signed build before diagnosis.
+Factory research notes
+Hardware and driver selection|Independent verification|Learning from failures"""}
+TOUR={
+'zh': ['让软件适配新的硬件。','Circuit Intelligence 正在构建一座 AI 嵌入式软件工厂。换一块屏幕，原来的驱动还能用吗？沿着生产线，看一块新板如何从器件手册走到签名固件。','流水线示意','暂停','播放','查看全部工段','读取规格|探测板卡|适配驱动|真机验证|签名与回访','从手册提取屏幕时序和供电要求，缺失的信息单独列出。|读取板上器件标识，检查接线与原理图是否一致。|先匹配已有驱动。时序变化就调参，缺少控制逻辑时才写新代码。|用冷启动和唤醒测试检查白屏。复现故障后退回修复，再次验证。|只签名已验收的版本。现场发现的问题会成为下一块板的测试用例。','精选工程笔记','模拟白屏返工','白屏复现 → 退回 P4 修正时序，保留故障记录。','重新验证'],
+'en':['Adapting software to new hardware.','Circuit Intelligence is building an AI software factory for embedded devices. When a display changes, can the driver stay the same? Follow a board from datasheet to signed firmware.','Illustrative workflow','Pause','Play','Explore all stations','Read specs|Probe board|Adapt drivers|Verify on board|Sign & monitor','Extract timing and power requirements from the datasheet and flag missing information.|Read the panel ID and check wiring against the schematic.|Match existing drivers first. Retune timing when possible and write only the missing controls.|Check cold starts and wake cycles. Send reproducible display faults back for repair and retest.|Sign only the approved build. Turn field issues into test cases for the next board.','Selected engineering notes','Simulate a blank screen','Fault reproduced → Return to P4 to adjust timing and keep the failure log.','Retest']}

@@ -4,93 +4,58 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Circuit Intelligence</title>
-<meta name="description" content="Circuit Intelligence is building an AI software factory for embedded devices: new boards in, signed and traceable firmware out, faster with every product.">
+<meta name="description" content="Circuit Intelligence is building AI that adapts software to new hardware.">
 <link rel="canonical" href="https://cirint.com/">
 <link rel="alternate" hreflang="en" href="https://cirint.com/">
 <link rel="alternate" hreflang="zh-CN" href="https://cirint.com/zh/">
 <meta property="og:title" content="Circuit Intelligence">
-<meta property="og:description" content="Circuit Intelligence is building an AI software factory for embedded devices: new boards in, signed and traceable firmware out, faster with every product.">
+<meta property="og:description" content="Circuit Intelligence is building AI that adapts software to new hardware.">
 <meta property="og:url" content="https://cirint.com/">
 <meta property="og:type" content="website">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
+
+<script>document.documentElement.classList.add("js")</script><script src="/assets/home.js" defer></script>
 </head>
-<body>
+<body class="home">
 <header class="top">
-  <a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M9 16h6l3-5h5M18 21h5M15 16l3 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="11" r="1.9" fill="currentColor"/><circle cx="23" cy="21" r="1.9" fill="currentColor"/><circle cx="9" cy="16" r="1.9" fill="currentColor"/></svg><span>Circuit Intelligence</span></a>
+  <a class="brand" href="/"><svg viewBox="0 0 1060 220" width="148" role="img" aria-label="cirint"><g transform="translate(-31 -85)"><g fill="#061d42"><path d="M155 124H134C24 124-9 270 90 270H120L130 229H104C58 229 78 162 127 162H146ZM207 124H231Q246 124 241 139L238 151Q235 162 222 162H198ZM183 229H218Q231 229 228 242L224 258Q221 270 207 270H173Z"/></g><path fill="#00afff" d="M152 87H216C231 87 230 109 215 109H204L161 283H173C188 283 186 304 173 304H110C95 304 97 283 111 283H123L165 109H151C136 109 138 87 152 87Z"/></g><g transform="translate(-110 -58)"><g fill="#061d42"><path d="M519 124H552Q567 124 563 139L560 150Q557 162 544 162H488C429 162 418 227 469 227H531Q545 227 541 242L537 259Q534 271 520 271H452C348 271 368 124 519 124Z"/>
+<path d="M600 124H624Q638 124 634 139L608 259Q605 271 592 271H568Q554 271 557 257L583 137Q586 124 600 124Z M737 123H760Q774 123 770 139L767 151Q764 162 751 162H727Q700 162 694 187L679 258Q676 271 664 271H639Q625 271 628 258L646 176Q658 123 737 123Z M806 124H830Q845 124 841 139L815 259Q812 271 799 271H775Q760 271 763 257L790 137Q793 124 806 124Z M845 271Q831 271 835 256L850 190C860 145 892 122 945 122C1000 122 1030 149 1018 199L1005 258Q1002 271 989 271H965Q951 271 954 257L968 195C976 153 909 154 900 192L886 258Q883 271 871 271Z M1078 80H1101Q1114 80 1110 94L1106 114Q1104 122 1112 122H1155Q1169 122 1165 137L1162 149Q1159 161 1147 161H1101Q1095 161 1094 168L1087 201Q1081 226 1111 226H1155Q1169 226 1165 240L1161 258Q1158 270 1145 270H1095Q1020 270 1037 200L1060 94Q1063 80 1078 80Z"/></g>
+<path fill="#00afff" d="M614 65H635Q650 65 646 80L642 97Q639 111 625 111H604Q590 111 593 97L597 79Q600 65 614 65Z M821 65H842Q857 65 853 80L849 97Q846 111 832 111H811Q797 111 800 97L804 79Q807 65 821 65Z"/></g></svg></a>
   <nav><a href="/" aria-current="page">Home</a><a href="/research/">Research</a><a href="/join/">Join Us</a><a class="lang" href="/zh/" hreflang="zh-CN">中文</a></nav>
 </header>
 <main>
 <section class="hero">
-  <h1>Circuit Intelligence is building an AI software factory for embedded devices.</h1>
-  <p>A new board and its documents go in. Signed, traceable firmware comes out. In between, AI does the work, machines and people do the judging, and every product leaves behind knowledge that makes the next one faster.</p>
-<p>Cameras, displays, feature phones, in-car screens: the knowledge it takes to bring up a board should compound, not walk out the door with the engineer who learned it.</p>
-  <p class="cta"><a href="/join/">Bring us a board →</a></p>
+  <p class="mission"><strong>cirint</strong> is working to bring on-device AI to electronics with limited memory and computing power. We study how AI can develop embedded software, adapt it to different chips and peripherals, and test it on real devices.</p>
 </section>
-<figure class="diagram"><svg viewBox="0 0 920 250" role="img" aria-label="New board + documents → P1…P10 → Signed firmware">
-<text class="cap" x="15" y="38">New board + documents</text>
-<text class="cap" x="905" y="38" text-anchor="end">Signed firmware</text>
-<g><rect class="st" x="15" y="58" width="80" height="64" rx="8"/><text class="sid" x="55" y="84">P1</text><text class="sn" x="55" y="106">Spec</text></g><g><rect class="st" x="104" y="58" width="80" height="64" rx="8"/><text class="sid" x="144" y="84">P2</text><text class="sn" x="144" y="106">Board</text></g><g><rect class="st" x="193" y="58" width="80" height="64" rx="8"/><text class="sid" x="233" y="84">P3</text><text class="sn" x="233" y="106">Select</text></g><g><rect class="st" x="282" y="58" width="80" height="64" rx="8"/><text class="sid" x="322" y="84">P4</text><text class="sn" x="322" y="106">Source</text></g><g><rect class="st" x="371" y="58" width="80" height="64" rx="8"/><text class="sid" x="411" y="84">P5</text><text class="sn" x="411" y="106">Verified</text></g><g><rect class="st" x="460" y="58" width="80" height="64" rx="8"/><text class="sid" x="500" y="84">P6</text><text class="sn" x="500" y="106">Candidate</text></g><g><rect class="st" x="549" y="58" width="80" height="64" rx="8"/><text class="sid" x="589" y="84">P7</text><text class="sn" x="589" y="106">Soak</text></g><g><rect class="st" x="638" y="58" width="80" height="64" rx="8"/><text class="sid" x="678" y="84">P8</text><text class="sn" x="678" y="106">Approve</text></g><g><rect class="st" x="727" y="58" width="80" height="64" rx="8"/><text class="sid" x="767" y="84">P9</text><text class="sn" x="767" y="106">Sign</text></g><g><rect class="st" x="816" y="58" width="80" height="64" rx="8"/><text class="sid" x="856" y="84">P10</text><text class="sn" x="856" y="106">Field</text></g><path class="ar" d="M95 90h9"/><path class="ar" d="M184 90h9"/><path class="ar" d="M273 90h9"/><path class="ar" d="M362 90h9"/><path class="ar" d="M451 90h9"/><path class="ar" d="M540 90h9"/><path class="ar" d="M629 90h9"/><path class="ar" d="M718 90h9"/><path class="ar" d="M807 90h9"/>
-<rect class="kb" x="15" y="170" width="890" height="56" rx="8"/>
-<text class="kbt" x="460" y="194">Knowledge base</text>
-<text class="kbs" x="460" y="214">every measurement and every failure is kept</text>
-<path class="up" d="M95 166v-40M450 166v-40M805 126v40"/>
-<text class="loop" x="815" y="152">field data</text>
-</svg><figcaption>Ten stations, one gate at a time. Underneath: what every product has taught us.</figcaption></figure>
-<section>
-  <h2 class="label">Research</h2>
-  <ul class="posts">
-<li class="post">
-  <a class="post-title" href="/research/embedded-software-factory/">An Embedded Software Factory</a>
-  <time datetime="2026-12">December 2026</time>
-  <p>Bringing up software for a new device is still mostly craft. We are turning it into a factory: a new board and its documents go in, signed and traceable firmware comes out, and every product leaves the line faster than the one before.</p>
-  <a class="more" href="/research/embedded-software-factory/">Read more →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/research/the-judge-is-not-the-worker/">The Judge Is Not the Worker</a>
-  <time datetime="2026-12">December 2026</time>
-  <p>In our factory, AI does the work and machines do the judging, and the AI cannot change the judge. Why we split every tool into process equipment and inspection equipment.</p>
-  <a class="more" href="/research/the-judge-is-not-the-worker/">Read more →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/research/reuse-retune-rewrite/">Reuse, Retune, Rewrite</a>
-  <time datetime="2026-12">December 2026</time>
-  <p>The cheapest driver is the one you don't write. How the factory decides, component by component, whether to reuse proven code, change its parameters, or write something new.</p>
-  <a class="more" href="/research/reuse-retune-rewrite/">Read more →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/research/only-what-passed-moves-on/">Only What Passed Moves On</a>
-  <time datetime="2026-12">December 2026</time>
-  <p>A station can only take parts that have been inspected and stored. Five possible verdicts, a fingerprint on everything, and rollbacks that don't throw away good work.</p>
-  <a class="more" href="/research/only-what-passed-moves-on/">Read more →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/research/every-failure-buys-something-back/">Every Failure Buys Something Back</a>
-  <time datetime="2026-12">December 2026</time>
-  <p>A failure that leaves nothing behind will happen again. How each kind of failure is turned into something reusable, and why real hardware outranks every other source of truth.</p>
-  <a class="more" href="/research/every-failure-buys-something-back/">Read more →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/research/a-factory-that-improves-itself/">A Factory That Improves Itself</a>
-  <time datetime="2026-12">December 2026</time>
-  <p>Once a week the factory asks itself what to change. Anyone can propose an improvement, but it has to win on problems it has never seen, and it can never touch the judge.</p>
-  <a class="more" href="/research/a-factory-that-improves-itself/">Read more →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/research/why-it-compounds/">Why It Compounds</a>
-  <time datetime="2026-12">December 2026</time>
-  <p>Models, prompts and process diagrams can be copied. Records from real boards and real projects cannot. What we expect to prove at the 1st, 5th, 10th and 20th product.</p>
-  <a class="more" href="/research/why-it-compounds/">Read more →</a>
-</li>
-</ul>
+<section id="how-it-works">
+<h2>The embedded software factory</h2>
+<p>Which drivers can we reuse on a new board? Which need tuning or a rewrite? We’re building an AI-assisted workflow that starts with datasheets and checks each decision on real hardware.</p>
+<div id="cirint-flow" style="overflow:auto;margin:2rem 0;background:radial-gradient(#d6e3ef 0.8px,transparent 1px) 0 0/16px 16px">
+<style>#cirint-flow svg{width:100%;min-width:640px;display:block}#cirint-flow .pulse{stroke:#efffff;stroke-width:4;stroke-dasharray:13 69;filter:drop-shadow(0 0 4px #00afff);animation:ciLight 1.35s linear infinite}@keyframes ciLight{to{stroke-dashoffset:-82}}@media(prefers-reduced-motion:reduce){#cirint-flow .pulse{animation:none}}</style>
+<svg viewBox="0 0 900 332" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#061d42" role="img" aria-label="cirint · ADAPTATION ENGINE · Hardware → Identify → Adapt → Verify → Firmware → Field feedback">
+<rect x="139" y="17" width="622" height="231" rx="20" fill="#f7fbff" stroke="#bfd5e8" stroke-dasharray="5 6"/>
+<rect x="338" y="27" width="224" height="66" rx="13" fill="#fff" stroke="#bfd5e8" stroke-width="1.5"/>
+<g transform="translate(352 40) scale(.18) translate(-30 -85)"><g fill="#061d42"><path d="M155 124H134C24 124-9 270 90 270H120L130 229H104C58 229 78 162 127 162H146ZM207 124H231Q246 124 241 139L238 151Q235 162 222 162H198ZM183 229H218Q231 229 228 242L224 258Q221 270 207 270H173Z"/></g><path fill="#00afff" d="M152 87H216C231 87 230 109 215 109H204L161 283H173C188 283 186 304 173 304H110C95 304 97 283 111 283H123L165 109H151C136 109 138 87 152 87Z"/></g>
+<text x="475" y="66" font-family="Menlo,monospace" font-size="15" font-weight="bold">ADAPTATION ENGINE</text>
+<g fill="none" stroke="#00afff" stroke-width="7" stroke-linecap="round">
+<path id="ciRoute" d="M450 97v32 M92 175h58 M318 175h39 M540 175h39 M747 175h57 M846 216v59q0 20-20 20H74q-20 0-20-20v-59"/>
+<use href="#ciRoute" class="pulse"/></g>
+<path fill="#00afff" d="M441 123h18l-9 12z M144 166v18l13-9z M351 166v18l13-9z M573 166v18l13-9z M798 166v18l13-9z M45 220h18l-9-13z"/>
+<g stroke="#061d42" stroke-width="3" fill="#ffffff" stroke-linejoin="round"><path d="M34 149h28l12 12v40H34z M62 149v12h12 M42 173h24 M42 182h24 M42 191h14"/><rect x="824" y="152" width="44" height="45" rx="5"/><path fill="none" d="m834 174 9 9 15-18 M832 145v7m14-7v7m14-7v7m-28 45v7m14-7v7m14-7v7"/></g><text x="54" y="128">Hardware</text><rect x="160" y="136" width="154" height="78" rx="11" fill="#ffffff" stroke="#bfd5e8"/><text x="237" y="181">Identify</text><rect x="373" y="136" width="154" height="78" rx="11" fill="#00afff" stroke="#bfd5e8"/><text x="450" y="181">Adapt</text><rect x="586" y="136" width="154" height="78" rx="11" fill="#ffffff" stroke="#bfd5e8"/><text x="663" y="181">Verify</text><text x="846" y="128">Firmware</text><rect x="368" y="277" width="164" height="36" rx="18" fill="#f7fbff"/><text x="450" y="301">Field feedback</text></svg><svg class="portrait" viewBox="0 0 340 438" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#061d42" role="img" aria-label="cirint · ADAPTATION ENGINE · Hardware → Identify → Adapt → Verify → Firmware → Field feedback">
+<path d="M150 49V373 M252 395H311Q325 395 325 381V35Q325 22 311 22H252" stroke="#00afff" fill="none" stroke-width="5" id="mobilePath"/><use href="#mobilePath" class="pulse"/><path fill="#00afff" d="M254 15v14l-10-7Z"/><rect x="55" y="1" width="190" height="42" rx="9" fill="white" stroke="#bdd8ea"/><text x="150" y="28" font-size="16">Hardware</text><rect x="55" y="73" width="190" height="42" rx="9" fill="white" stroke="#bdd8ea"/><text x="150" y="100" font-size="16">Identify</text><path fill="#00afff" d="M143 62h14l-7 10Z"/><rect x="55" y="215" width="190" height="42" rx="9" fill="#00afff" stroke="#bdd8ea"/><text x="150" y="242" font-size="16">Adapt</text><path fill="#00afff" d="M143 204h14l-7 10Z"/><rect x="55" y="295" width="190" height="42" rx="9" fill="white" stroke="#bdd8ea"/><text x="150" y="322" font-size="16">Verify</text><path fill="#00afff" d="M143 284h14l-7 10Z"/><rect x="55" y="374" width="190" height="42" rx="9" fill="white" stroke="#bdd8ea"/><text x="150" y="401" font-size="16">Firmware</text><path fill="#00afff" d="M143 363h14l-7 10Z"/><rect x="40" y="140" width="220" height="46" rx="10" fill="white" stroke="#bfd5e8"/><g transform="translate(54 152) scale(.11) translate(-30 -85)"><g fill="#061d42"><path d="M155 124H134C24 124-9 270 90 270H120L130 229H104C58 229 78 162 127 162H146ZM207 124H231Q246 124 241 139L238 151Q235 162 222 162H198ZM183 229H218Q231 229 228 242L224 258Q221 270 207 270H173Z"/></g><path fill="#00afff" d="M152 87H216C231 87 230 109 215 109H204L161 283H173C188 283 186 304 173 304H110C95 304 97 283 111 283H123L165 109H151C136 109 138 87 152 87Z"/></g><text x="165" y="168" font-size="14">ADAPTATION ENGINE</text><text transform="translate(310 210) rotate(-90)" font-size="14">Field feedback</text></svg></div>
+<p class="cta"><a href="/research/#p1">Explore all ten stages ↗</a></p>
+<details><summary style="cursor:pointer;padding:12px 0">See each step</summary><section class="tour"><div class="legend"><span>FIG. 01　 /　 Illustrative workflow</span><button data-stop="Pause" data-run="Play">Pause</button></div>
+    <div class="track"><button aria-pressed="true" data-step="1"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M22 20H62L77 35V83H22Z M62 20V35H77 M33 44H65 M33 53H60 M33 62H51 M33 71H58 M16 29V89H68"/></svg><span>Read specs</span></button><button aria-pressed="false" data-step="2"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 49L48 27L90 49L52 72Z M10 49V57L52 80L90 57V49 M52 72V80 M27 48L48 36L70 48L50 60Z M48 36V12 M44 18L48 12L52 18 M34 54L25 59 M66 57L75 62"/></svg><span>Probe board</span></button><button aria-pressed="false" data-step="3"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 50H32Q40 50 40 42V27Q40 20 48 20H79 M32 50H79 M32 50Q40 50 40 58V73Q40 80 48 80H79 M80 14H92V26H80Z M80 44H92V56H80Z M80 74H92V86H80Z"/></svg><span>Adapt drivers</span></button><button aria-pressed="false" data-step="5"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M11 22H89V72H11Z M50 72V83 M34 83H66 M18 49H32L39 35L48 61L58 42L64 49H82"/></svg><span>Verify on board</span></button><button aria-pressed="false" data-step="9"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M50 11L82 23V49Q82 73 50 89Q18 73 18 49V23Z M33 48L46 61L69 35"/></svg><span>Sign & monitor</span></button></div><div class="explain"><p >Extract timing and power requirements from the datasheet and flag missing information.</p><p hidden>Read the panel ID and check wiring against the schematic.</p><p hidden>Match existing drivers first. Retune timing when possible and write only the missing controls.</p><p hidden>Check cold starts and wake cycles. Send reproducible display faults back for repair and retest.</p><p hidden>Sign only the approved build. Turn field issues into test cases for the next board.</p></div>
+    <a class="more" href="/research/#p1">Explore all stations →</a></section><script src="/assets/tour.js" defer></script></details>
+  <p class="cta"><a href="/join/">Bring us a board ↗</a></p>
 </section>
-<section class="principles">
-  <h2 class="label">What we hold to</h2>
-  <ol><li><b>Only take what passed.</b> Saying “done” doesn’t count; inspection does.</li><li><b>If it wasn’t tested, say so.</b> Never record it as a failure, and never as a pass.</li><li><b>Every failure buys something back.</b> A knowledge card, a test case, or a better tool.</li><li><b>Keep one copy of every tool.</b> Tell its users before you change it.</li><li><b>In the field, roll back first.</b> Return to the last signed version, then find the cause.</li></ol>
-</section>
+<h2 class="label">Selected engineering notes</h2>
+<ol class="timeline"><li><a href="/research/embedded-software-factory/"><time datetime="2026-12">December 2026</time><strong><mark>New</mark>An Embedded Software Factory</strong><span>How we plan to turn board documentation into signed, traceable firmware and reuse verified findings to reduce work on the next board.</span></a></li><li><a href="/research/the-judge-is-not-the-worker/"><time datetime="2026-12">December 2026</time><strong>The Judge Is Not the Worker</strong><span>In our factory, AI does the work and machines do the judging, and the AI cannot change the judge. Why we split every tool into process equipment and inspection equipment.</span></a></li><li><a href="/research/reuse-retune-rewrite/"><time datetime="2026-12">December 2026</time><strong>Reuse, Retune, Rewrite</strong><span>The cheapest driver is the one you don't write. How the factory decides, component by component, whether to reuse proven code, change its parameters, or write something new.</span></a></li></ol>
+<p class="cta"><a href="/research/#notes">All research →</a></p>
 </main>
 <footer class="foot">
-  <span>© 2026 Circuit Intelligence</span>
+  <span><svg viewBox="25 82 225 226" width="30" aria-hidden="true"><g fill="#061d42"><path d="M155 124H134C24 124-9 270 90 270H120L130 229H104C58 229 78 162 127 162H146ZM207 124H231Q246 124 241 139L238 151Q235 162 222 162H198ZM183 229H218Q231 229 228 242L224 258Q221 270 207 270H173Z"/></g><path fill="#00afff" d="M152 87H216C231 87 230 109 215 109H204L161 283H173C188 283 186 304 173 304H110C95 304 97 283 111 283H123L165 109H151C136 109 138 87 152 87Z"/></svg>© 2026 Circuit Intelligence</span>
   <a href="mailto:admin@cirint.com">admin@cirint.com</a>
 </footer>
 </body>

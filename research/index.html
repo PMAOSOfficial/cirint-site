@@ -4,71 +4,65 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research · CirInt</title>
-<meta name="description" content="Notes on how we build software for hardware: the ideas behind the factory, and what we learn running it.">
+<meta name="description" content="How much software needs to change when a chip, memory budget or peripheral changes? We study how to reuse drivers and verify each change on the target device.">
 <link rel="canonical" href="https://cirint.com/research/">
 <link rel="alternate" hreflang="en" href="https://cirint.com/research/">
 <link rel="alternate" hreflang="zh-CN" href="https://cirint.com/zh/research/">
 <meta property="og:title" content="Research · CirInt">
-<meta property="og:description" content="Notes on how we build software for hardware: the ideas behind the factory, and what we learn running it.">
+<meta property="og:description" content="How much software needs to change when a chip, memory budget or peripheral changes? We study how to reuse drivers and verify each change on the target device.">
 <meta property="og:url" content="https://cirint.com/research/">
 <meta property="og:type" content="website">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
+
+
 </head>
-<body>
+<body class="interior">
 <header class="top">
-  <a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M9 16h6l3-5h5M18 21h5M15 16l3 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="11" r="1.9" fill="currentColor"/><circle cx="23" cy="21" r="1.9" fill="currentColor"/><circle cx="9" cy="16" r="1.9" fill="currentColor"/></svg><span>Circuit Intelligence</span></a>
+  <a class="brand" href="/"><svg viewBox="0 0 1060 220" width="148" role="img" aria-label="cirint"><g transform="translate(-31 -85)"><g fill="#061d42"><path d="M155 124H134C24 124-9 270 90 270H120L130 229H104C58 229 78 162 127 162H146ZM207 124H231Q246 124 241 139L238 151Q235 162 222 162H198ZM183 229H218Q231 229 228 242L224 258Q221 270 207 270H173Z"/></g><path fill="#00afff" d="M152 87H216C231 87 230 109 215 109H204L161 283H173C188 283 186 304 173 304H110C95 304 97 283 111 283H123L165 109H151C136 109 138 87 152 87Z"/></g><g transform="translate(-110 -58)"><g fill="#061d42"><path d="M519 124H552Q567 124 563 139L560 150Q557 162 544 162H488C429 162 418 227 469 227H531Q545 227 541 242L537 259Q534 271 520 271H452C348 271 368 124 519 124Z"/>
+<path d="M600 124H624Q638 124 634 139L608 259Q605 271 592 271H568Q554 271 557 257L583 137Q586 124 600 124Z M737 123H760Q774 123 770 139L767 151Q764 162 751 162H727Q700 162 694 187L679 258Q676 271 664 271H639Q625 271 628 258L646 176Q658 123 737 123Z M806 124H830Q845 124 841 139L815 259Q812 271 799 271H775Q760 271 763 257L790 137Q793 124 806 124Z M845 271Q831 271 835 256L850 190C860 145 892 122 945 122C1000 122 1030 149 1018 199L1005 258Q1002 271 989 271H965Q951 271 954 257L968 195C976 153 909 154 900 192L886 258Q883 271 871 271Z M1078 80H1101Q1114 80 1110 94L1106 114Q1104 122 1112 122H1155Q1169 122 1165 137L1162 149Q1159 161 1147 161H1101Q1095 161 1094 168L1087 201Q1081 226 1111 226H1155Q1169 226 1165 240L1161 258Q1158 270 1145 270H1095Q1020 270 1037 200L1060 94Q1063 80 1078 80Z"/></g>
+<path fill="#00afff" d="M614 65H635Q650 65 646 80L642 97Q639 111 625 111H604Q590 111 593 97L597 79Q600 65 614 65Z M821 65H842Q857 65 853 80L849 97Q846 111 832 111H811Q797 111 800 97L804 79Q807 65 821 65Z"/></g></svg></a>
   <nav><a href="/">Home</a><a href="/research/" aria-current="page">Research</a><a href="/join/">Join Us</a><a class="lang" href="/zh/research/" hreflang="zh-CN">中文</a></nav>
 </header>
 <main>
-<section class="page-head"><h1>Research</h1><p class="lead">Notes on how we build software for hardware: the ideas behind the factory, and what we learn running it.</p></section>
-<ul class="posts">
-<li class="post">
-  <a class="post-title" href="/research/embedded-software-factory/">An Embedded Software Factory</a>
-  <time datetime="2026-12">December 2026</time>
-  <p>Bringing up software for a new device is still mostly craft. We are turning it into a factory: a new board and its documents go in, signed and traceable firmware comes out, and every product leaves the line faster than the one before.</p>
-  <a class="more" href="/research/embedded-software-factory/">Read more →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/research/the-judge-is-not-the-worker/">The Judge Is Not the Worker</a>
-  <time datetime="2026-12">December 2026</time>
-  <p>In our factory, AI does the work and machines do the judging, and the AI cannot change the judge. Why we split every tool into process equipment and inspection equipment.</p>
-  <a class="more" href="/research/the-judge-is-not-the-worker/">Read more →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/research/reuse-retune-rewrite/">Reuse, Retune, Rewrite</a>
-  <time datetime="2026-12">December 2026</time>
-  <p>The cheapest driver is the one you don't write. How the factory decides, component by component, whether to reuse proven code, change its parameters, or write something new.</p>
-  <a class="more" href="/research/reuse-retune-rewrite/">Read more →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/research/only-what-passed-moves-on/">Only What Passed Moves On</a>
-  <time datetime="2026-12">December 2026</time>
-  <p>A station can only take parts that have been inspected and stored. Five possible verdicts, a fingerprint on everything, and rollbacks that don't throw away good work.</p>
-  <a class="more" href="/research/only-what-passed-moves-on/">Read more →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/research/every-failure-buys-something-back/">Every Failure Buys Something Back</a>
-  <time datetime="2026-12">December 2026</time>
-  <p>A failure that leaves nothing behind will happen again. How each kind of failure is turned into something reusable, and why real hardware outranks every other source of truth.</p>
-  <a class="more" href="/research/every-failure-buys-something-back/">Read more →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/research/a-factory-that-improves-itself/">A Factory That Improves Itself</a>
-  <time datetime="2026-12">December 2026</time>
-  <p>Once a week the factory asks itself what to change. Anyone can propose an improvement, but it has to win on problems it has never seen, and it can never touch the judge.</p>
-  <a class="more" href="/research/a-factory-that-improves-itself/">Read more →</a>
-</li>
-<li class="post">
-  <a class="post-title" href="/research/why-it-compounds/">Why It Compounds</a>
-  <time datetime="2026-12">December 2026</time>
-  <p>Models, prompts and process diagrams can be copied. Records from real boards and real projects cannot. What we expect to prove at the 1st, 5th, 10th and 20th product.</p>
-  <a class="more" href="/research/why-it-compounds/">Read more →</a>
-</li>
-</ul>
+<section class="page-head"><h1>Research</h1><p class="lead">How much software needs to change when a chip, memory budget or peripheral changes? We study how to reuse drivers and verify each change on the target device.</p></section>
+<section id="line"><h2>From a new board to traceable firmware</h2><p>Follow a display replacement through the line. Select a station to inspect its decisions. This is an illustrative workflow.</p>
+    <div class="machine"><div class="rail"><button aria-pressed="false" aria-label="P1 Define requirements">P1</button><button aria-pressed="false" aria-label="P2 Probe the board">P2</button><button aria-pressed="true" aria-label="P3 Choose a driver strategy">P3</button><button aria-pressed="false" aria-label="P4 Prepare source">P4</button><button aria-pressed="false" aria-label="P5 Verify function">P5</button><button aria-pressed="false" aria-label="P6 Freeze the candidate">P6</button><button aria-pressed="false" aria-label="P7 Test stability">P7</button><button aria-pressed="false" aria-label="P8 Review risk">P8</button><button aria-pressed="false" aria-label="P9 Sign and deploy">P9</button><button aria-pressed="false" aria-label="P10 Monitor in the field">P10</button></div><div aria-live="polite"><section class="stage" hidden><small>Station 01 / 10</small><h3>Define requirements</h3>
+        <div class="io">Input · Product brief and datasheet　→　Output · Specification</div><div>Trace resolution, refresh rate, power and initialization timing to their sources.</div>
+        <div class="gate"><b>Verification and rework</b>　Request missing reset timings before proceeding.</div>
+        <a href="/research/embedded-software-factory/">Related note · An Embedded Software Factory ↗</a></section><section class="stage" hidden><small>Station 02 / 10</small><h3>Probe the board</h3>
+        <div class="io">Input · Specification and sample board　→　Output · Board profile</div><div>Check the panel identifier, interface and reset pin against the schematic.</div>
+        <div class="gate"><b>Verification and rework</b>　Resolve any mismatch in board revision.</div>
+        <a href="/research/embedded-software-factory/">Related note · An Embedded Software Factory ↗</a></section><section class="stage" ><small>Station 03 / 10</small><h3>Choose a driver strategy</h3>
+        <div class="io">Input · Board profile and available drivers　→　Output · Adaptation plan</div><div><div class="choices" role="group" aria-label="Choose a display"><button aria-pressed="false">Exact match</button><button aria-pressed="true">Timing change</button><button aria-pressed="false">New controller</button></div><div aria-live="polite"><p hidden>Reuse the driver. The part, wiring and timing match a verified design. Test the existing driver on the new board.</p><p >Retune the parameters. The panel needs a longer delay after reset. Adjust the initialization timing and repeat the cold-start test.</p><p hidden>Write new code. If no existing driver supports the command set, AI helps implement the missing controls for independent testing.</p></div></div>
+        <div class="gate"><b>Verification and rework</b>　Return to probing if evidence is incomplete. A matching part number alone is insufficient.</div>
+        <a href="/research/reuse-retune-rewrite/">Related note · Reuse, Retune, Rewrite ↗</a></section><section class="stage" hidden><small>Station 04 / 10</small><h3>Prepare source</h3>
+        <div class="io">Input · Adaptation plan　→　Output · Source for review</div><div>Apply the device tree, pin and driver settings. Record each change.</div>
+        <aside hidden class="repair">Fault reproduced → Return to P4 to adjust timing and keep the failure log. <button>Retest →</button></aside><div class="gate"><b>Verification and rework</b>　Revisit P3 if changes exceed the approved scope.</div>
+        <a href="/research/reuse-retune-rewrite/">Related note · Reuse, Retune, Rewrite ↗</a></section><section class="stage" hidden><small>Station 05 / 10</small><h3>Verify function</h3>
+        <div class="io">Input · Source and test cases　→　Output · Functionally tested build</div><div>Build firmware, repeat cold starts on hardware and inspect color, orientation and the first frame.</div>
+        <button class="fault">Simulate a blank screen</button><div class="gate"><b>Verification and rework</b>　If the screen flashes white, save the logs and return to P4 for repair and retesting.</div>
+        <a href="/research/the-judge-is-not-the-worker/">Related note · The Judge Is Not the Worker ↗</a></section><section class="stage" hidden><small>Station 06 / 10</small><h3>Freeze the candidate</h3>
+        <div class="io">Input · Functional build　→　Output · Release candidate</div><div>Compare display timing, image quality and power draw. Freeze a configuration within budget.</div>
+        <div class="gate"><b>Verification and rework</b>　If power exceeds the budget, retune and repeat affected tests.</div>
+        <a href="/research/only-what-passed-moves-on/">Related note · Only What Passed Moves On ↗</a></section><section class="stage" hidden><small>Station 07 / 10</small><h3>Test stability</h3>
+        <div class="io">Input · Frozen candidate　→　Output · Stability report</div><div>Repeat sleep, wake and refresh cycles without changing the build.</div>
+        <div class="gate"><b>Verification and rework</b>　A blank screen on wake requires a fix and a fresh run.</div>
+        <a href="/research/only-what-passed-moves-on/">Related note · Only What Passed Moves On ↗</a></section><section class="stage" hidden><small>Station 08 / 10</small><h3>Review risk</h3>
+        <div class="io">Input · Test reports and change history　→　Output · Release decision</div><div>Assign reviewers by risk and examine remaining issues and the rollback plan.</div>
+        <div class="gate"><b>Verification and rework</b>　Missing evidence requires another test.</div>
+        <a href="/research/only-what-passed-moves-on/">Related note · Only What Passed Moves On ↗</a></section><section class="stage" hidden><small>Station 09 / 10</small><h3>Sign and deploy</h3>
+        <div class="io">Input · Approved candidate　→　Output · Signed firmware</div><div>Match the fingerprint to the tested build, sign it and release in stages.</div>
+        <div class="gate"><b>Verification and rework</b>　Stop signing if the fingerprints differ.</div>
+        <a href="/research/only-what-passed-moves-on/">Related note · Only What Passed Moves On ↗</a></section><section class="stage" hidden><small>Station 10 / 10</small><h3>Monitor in the field</h3>
+        <div class="io">Input · Field reports and prior baseline　→　Output · Regression cases and reusable findings</div><div>Compare display faults across versions. Turn reproducible failures into tests for the next board.</div>
+        <div class="gate"><b>Verification and rework</b>　Roll back serious regressions to the previous signed build before diagnosis.</div>
+        <a href="/research/every-failure-buys-something-back/">Related note · Every Failure Buys Something Back ↗</a></section></div>
+    <div class="walk"><button disabled>← Back</button><button data-next="Next" data-reset="Start over">Next →</button></div></div></section>
+    <script src="/assets/line.js" defer></script><section id="notes"><h2 class="label">Factory research notes</h2><ol class="timeline"><li><a href="/research/embedded-software-factory/"><time datetime="2026-12">December 2026</time><strong><mark>New</mark>An Embedded Software Factory</strong><span>How we plan to turn board documentation into signed, traceable firmware and reuse verified findings to reduce work on the next board.</span></a></li><li><a href="/research/the-judge-is-not-the-worker/"><time datetime="2026-12">December 2026</time><strong>The Judge Is Not the Worker</strong><span>In our factory, AI does the work and machines do the judging, and the AI cannot change the judge. Why we split every tool into process equipment and inspection equipment.</span></a></li><li><a href="/research/reuse-retune-rewrite/"><time datetime="2026-12">December 2026</time><strong>Reuse, Retune, Rewrite</strong><span>The cheapest driver is the one you don't write. How the factory decides, component by component, whether to reuse proven code, change its parameters, or write something new.</span></a></li><li><a href="/research/only-what-passed-moves-on/"><time datetime="2026-12">December 2026</time><strong>Only What Passed Moves On</strong><span>A station can only take parts that have been inspected and stored. Five possible verdicts, a fingerprint on everything, and rollbacks that don't throw away good work.</span></a></li><li><a href="/research/every-failure-buys-something-back/"><time datetime="2026-12">December 2026</time><strong>Every Failure Buys Something Back</strong><span>A failure that leaves nothing behind will happen again. How each kind of failure is turned into something reusable, and why real hardware outranks every other source of truth.</span></a></li><li><a href="/research/a-factory-that-improves-itself/"><time datetime="2026-12">December 2026</time><strong>A Factory That Improves Itself</strong><span>Once a week the factory asks itself what to change. Anyone can propose an improvement, but it has to win on problems it has never seen, and it can never touch the judge.</span></a></li><li><a href="/research/why-it-compounds/"><time datetime="2026-12">December 2026</time><strong>Why It Compounds</strong><span>Models, prompts and process diagrams can be copied. Records from real boards and real projects cannot. What we expect to prove at the 1st, 5th, 10th and 20th product.</span></a></li></ol></section>
 </main>
 <footer class="foot">
-  <span>© 2026 Circuit Intelligence</span>
+  <span><svg viewBox="25 82 225 226" width="30" aria-hidden="true"><g fill="#061d42"><path d="M155 124H134C24 124-9 270 90 270H120L130 229H104C58 229 78 162 127 162H146ZM207 124H231Q246 124 241 139L238 151Q235 162 222 162H198ZM183 229H218Q231 229 228 242L224 258Q221 270 207 270H173Z"/></g><path fill="#00afff" d="M152 87H216C231 87 230 109 215 109H204L161 283H173C188 283 186 304 173 304H110C95 304 97 283 111 283H123L165 109H151C136 109 138 87 152 87Z"/></svg>© 2026 Circuit Intelligence</span>
   <a href="mailto:admin@cirint.com">admin@cirint.com</a>
 </footer>
 </body>

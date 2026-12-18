@@ -55,7 +55,9 @@ git add -A && git commit -m "说明改了什么" && git push
 `content.py` 顶部 `SITE["email"]`，另外 `PAGES["join"]` 正文里也写了一次，用全局搜索一起替换。
 
 ### 改样式
-`assets/style.css`。颜色变量在最上面的 `:root`（主色是绿色 `--accent`），深色模式在紧接着的 `@media (prefers-color-scheme:dark)` 里。
+`assets/style.css`。颜色变量在最上面的 `:root`：白底、深蓝文字、亮蓝点缀。英文标题和首页介绍使用 Space Mono，英文正文使用 DM Sans，中文使用 Noto Sans SC。字体本地存放在 `assets/fonts/`，许可证同目录。
+
+首页第一屏只显示介绍，`assets/home.js` 控制逐字展现和滚动后工厂内容的淡入。开启系统“减少动态效果”时直接显示内容。
 
 ## 4. 生成预览包（可选）
 
